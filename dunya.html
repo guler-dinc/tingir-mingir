@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dünya turu | Tıngır Mıngır</title>
+  <meta name="description" content="Bir ülke seç, yemeklerini fotoğraflarıyla keşfet.">
+  <meta name="theme-color" content="#0c2e30">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/dunya.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="kap ust-ic">
+      <a class="marka" href="index.html">
+        <img src="img/logo.svg" alt="" width="48" height="48">
+        <span>Tıngır Mıngır</span>
+      </a>
+      <button class="menu-dugme" id="menuDugme" type="button" aria-expanded="false" aria-controls="anaMenu">
+        <span class="menu-cizgi" aria-hidden="true"></span>
+        <span class="gizli-metin">Menü</span>
+      </button>
+      <nav class="menu" id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="tarifler.html">Tarifler</a></li>
+          <li><a href="dunya.html" aria-current="page">Dünya turu</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+        <button class="tema-dugme" id="temaDugme" type="button">Karanlık mod</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="kap bolum" aria-labelledby="dunyaBaslik">
+      <div class="dunya-ust">
+        <div>
+          <h1 id="dunyaBaslik">Dünya turu</h1>
+          <p>Bir ülke seç, yemekleri gelsin. Bu sayfadaki tarifler <a href="https://www.themealdb.com" target="_blank" rel="noopener noreferrer">TheMealDB</a> kaynağından canlı gelir ve İngilizcedir.</p>
+        </div>
+        <button class="dugme" id="sansDugme" type="button">Rastgele yemek göster</button>
+      </div>
+      <div class="ulkeler" id="ulkeler" role="group" aria-label="Ülke seç"></div>
+      <h2 id="ulkeBaslik" class="ulke-baslik"></h2>
+      <div id="dunyaDurumu" aria-live="polite"></div>
+      <div class="foto-izgara" id="yemekler"></div>
+      <p class="ortala"><button class="dugme dugme-ikincil" id="dahaDugme" type="button" hidden>Daha fazla göster</button></p>
+    </section>
+
+    <dialog class="yemek-pencere" id="yemekPenceresi" aria-label="Yemek ayrıntısı">
+      <button class="dugme dugme-ikincil" id="pencereKapat" type="button">Kapat</button>
+      <div id="pencereIcerik"></div>
+    </dialog>
+  </main>
+
+  <footer class="alt">
+    <div class="ortu" aria-hidden="true"></div>
+    <div class="kap alt-ic">
+      <p class="alt-soz">Tencere kapağını bulur, tarif sahibini.</p>
+      <ul>
+        <li><a href="tarifler.html?mutfak=turk">Türk mutfağı</a></li>
+        <li><a href="tarifler.html?mutfak=dunya">Dünya mutfağı</a></li>
+        <li><a href="tarifler.html?favori=1">Favorilerim</a></li>
+        <li><a href="iletisim.html">Bize yaz</a></li>
+      </ul>
+      <p class="alt-not">CEN303 Web Mobil Programlama final projesi, 2026. Çizimler ve GIF'ler bu site için üretildi.</p>
+    </div>
+  </footer>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+</body>
+</html>

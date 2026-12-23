@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim | Tıngır Mıngır</title>
+  <meta name="description" content="Tarif öner, soru sor ya da hata bildir.">
+  <meta name="theme-color" content="#0c2e30">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/iletisim.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="kap ust-ic">
+      <a class="marka" href="index.html">
+        <img src="img/logo.svg" alt="" width="48" height="48">
+        <span>Tıngır Mıngır</span>
+      </a>
+      <button class="menu-dugme" id="menuDugme" type="button" aria-expanded="false" aria-controls="anaMenu">
+        <span class="menu-cizgi" aria-hidden="true"></span>
+        <span class="gizli-metin">Menü</span>
+      </button>
+      <nav class="menu" id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="tarifler.html">Tarifler</a></li>
+          <li><a href="dunya.html">Dünya turu</a></li>
+          <li><a href="iletisim.html" aria-current="page">İletişim</a></li>
+        </ul>
+        <button class="tema-dugme" id="temaDugme" type="button">Karanlık mod</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="kap bolum iletisim" aria-labelledby="iletisimBaslik">
+      <div class="iletisim-yan">
+        <h1 id="iletisimBaslik">Tarifini bizimle paylaş</h1>
+        <p>Aileden gelen bir tarif öner, soru sor ya da bir hatayı haber ver.</p>
+        <p class="ipucu">Bu bir ders projesi. Mesajın sunucuya gitmez, yalnızca kendi tarayıcında saklanır.</p>
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="img/gif/pisiyor-sabit.png">
+            <img class="gif" src="img/gif/pisiyor.gif" alt="Kapağı tıngırdayarak kaynayan bakır tencere" width="360" height="360" loading="lazy">
+          </picture>
+      </div>
+      <div>
+        <form class="form" id="iletisimFormu" action="#" method="post">
+          <div class="alan">
+            <label for="ad">Adın</label>
+            <input id="ad" name="ad" type="text" required minlength="2" maxlength="60" autocomplete="name" aria-describedby="adHata">
+            <p class="hata" id="adHata"></p>
+          </div>
+          <div class="alan">
+            <label for="eposta">E-posta adresin</label>
+            <input id="eposta" name="eposta" type="email" required maxlength="120" autocomplete="email" placeholder="ornek@eposta.com" aria-describedby="epostaHata">
+            <p class="hata" id="epostaHata"></p>
+          </div>
+          <div class="alan">
+            <label for="konu">Konu</label>
+            <select id="konu" name="konu" required aria-describedby="konuHata">
+              <option value="">Bir konu seç</option>
+              <option>Tarif önerisi</option>
+              <option>Soru</option>
+              <option>Hata bildirimi</option>
+            </select>
+            <p class="hata" id="konuHata"></p>
+          </div>
+          <div class="alan">
+            <label for="mesaj">Mesajın</label>
+            <textarea id="mesaj" name="mesaj" rows="6" required minlength="20" maxlength="500" aria-describedby="mesajHata mesajSayac"></textarea>
+            <p class="sayac" id="mesajSayac">0 / 500</p>
+            <p class="hata" id="mesajHata"></p>
+          </div>
+          <button class="dugme" type="submit">Mesajı kaydet</button>
+          <p class="taslak" id="taslakBilgi" aria-live="polite"></p>
+        </form>
+        <div id="formSonucu" role="status"></div>
+      </div>
+    </section>
+
+    <section class="kap bolum" id="mesajBolumu" aria-labelledby="mesajlarBaslik" hidden>
+      <h2 id="mesajlarBaslik">Kaydettiğin mesajlar</h2>
+      <div class="mesajlar" id="mesajListesi"></div>
+    </section>
+  </main>
+
+  <footer class="alt">
+    <div class="ortu" aria-hidden="true"></div>
+    <div class="kap alt-ic">
+      <p class="alt-soz">Tencere kapağını bulur, tarif sahibini.</p>
+      <ul>
+        <li><a href="tarifler.html?mutfak=turk">Türk mutfağı</a></li>
+        <li><a href="tarifler.html?mutfak=dunya">Dünya mutfağı</a></li>
+        <li><a href="tarifler.html?favori=1">Favorilerim</a></li>
+        <li><a href="iletisim.html">Bize yaz</a></li>
+      </ul>
+      <p class="alt-not">CEN303 Web Mobil Programlama final projesi, 2026. Çizimler ve GIF'ler bu site için üretildi.</p>
+    </div>
+  </footer>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+</body>
+</html>

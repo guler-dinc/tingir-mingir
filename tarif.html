@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarif | Tıngır Mıngır</title>
+  <meta name="description" content="Malzemeler, adım adım yapılış, porsiyon hesaplama ve zamanlayıcı.">
+  <meta name="theme-color" content="#0c2e30">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/veri.js" defer></script>
+  <script src="js/tarif.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="kap ust-ic">
+      <a class="marka" href="index.html">
+        <img src="img/logo.svg" alt="" width="48" height="48">
+        <span>Tıngır Mıngır</span>
+      </a>
+      <button class="menu-dugme" id="menuDugme" type="button" aria-expanded="false" aria-controls="anaMenu">
+        <span class="menu-cizgi" aria-hidden="true"></span>
+        <span class="gizli-metin">Menü</span>
+      </button>
+      <nav class="menu" id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="tarifler.html" aria-current="page">Tarifler</a></li>
+          <li><a href="dunya.html">Dünya turu</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+        <button class="tema-dugme" id="temaDugme" type="button">Karanlık mod</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <div id="tarifAlani"></div>
+
+    <dialog class="pisirme" id="pisirmeModu" aria-labelledby="pisirmeBaslik">
+      <div class="pisirme-ust">
+        <h2 id="pisirmeBaslik">Pişirme modu</h2>
+        <button class="dugme dugme-ikincil" id="pisirmeKapat" type="button">Kapat</button>
+      </div>
+      <progress id="pisirmeIlerleme" max="1" value="0" aria-label="Tarif ilerlemesi"></progress>
+      <div class="pisirme-govde" id="pisirmeGovde" aria-live="polite"></div>
+      <div class="dugme-sira">
+        <button class="dugme dugme-ikincil" id="pisirmeOnceki" type="button">Önceki adım</button>
+        <button class="dugme" id="pisirmeSonraki" type="button">Sonraki adım</button>
+      </div>
+    </dialog>
+
+    <aside class="zamanlayici" id="zamanlayici" aria-label="Zamanlayıcı" hidden>
+      <img src="img/logo.svg" alt="" width="40" height="40">
+      <span id="zamanlayiciSure" role="timer">00:00</span>
+      <button class="metin-dugme" id="zamanlayiciDurdur" type="button">Durdur</button>
+    </aside>
+  </main>
+
+  <footer class="alt">
+    <div class="ortu" aria-hidden="true"></div>
+    <div class="kap alt-ic">
+      <p class="alt-soz">Tencere kapağını bulur, tarif sahibini.</p>
+      <ul>
+        <li><a href="tarifler.html?mutfak=turk">Türk mutfağı</a></li>
+        <li><a href="tarifler.html?mutfak=dunya">Dünya mutfağı</a></li>
+        <li><a href="tarifler.html?favori=1">Favorilerim</a></li>
+        <li><a href="iletisim.html">Bize yaz</a></li>
+      </ul>
+      <p class="alt-not">CEN303 Web Mobil Programlama final projesi, 2026. Çizimler ve GIF'ler bu site için üretildi.</p>
+    </div>
+  </footer>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+</body>
+</html>

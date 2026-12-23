@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarifler | Tıngır Mıngır</title>
+  <meta name="description" content="Türk ve dünya mutfağından tarifleri ara, mutfağa, türe ve süreye göre filtrele.">
+  <meta name="theme-color" content="#0c2e30">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/ortak.js" defer></script>
+  <script src="js/veri.js" defer></script>
+  <script src="js/tarifler.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="kap ust-ic">
+      <a class="marka" href="index.html">
+        <img src="img/logo.svg" alt="" width="48" height="48">
+        <span>Tıngır Mıngır</span>
+      </a>
+      <button class="menu-dugme" id="menuDugme" type="button" aria-expanded="false" aria-controls="anaMenu">
+        <span class="menu-cizgi" aria-hidden="true"></span>
+        <span class="gizli-metin">Menü</span>
+      </button>
+      <nav class="menu" id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="tarifler.html" aria-current="page">Tarifler</a></li>
+          <li><a href="dunya.html">Dünya turu</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+        <button class="tema-dugme" id="temaDugme" type="button">Karanlık mod</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="kap bolum" aria-labelledby="listeBaslik">
+      <h1 id="listeBaslik">Tarifler</h1>
+      <form class="filtreler" id="filtreFormu" role="search">
+        <div class="alan alan-arama">
+          <label for="arama">Tarif veya malzeme ara</label>
+          <input id="arama" name="arama" type="search" placeholder="Örneğin: patlıcan" autocomplete="off">
+        </div>
+        <fieldset class="secenekler">
+          <legend>Mutfak</legend>
+          <label><input type="radio" name="mutfak" value="" checked><span>Hepsi</span></label>
+          <label><input type="radio" name="mutfak" value="turk"><span>Türk</span></label>
+          <label><input type="radio" name="mutfak" value="dunya"><span>Dünya</span></label>
+        </fieldset>
+        <div class="alan">
+          <label for="kategori">Tür</label>
+          <select id="kategori" name="kategori">
+            <option value="">Hepsi</option>
+            <option>Kahvaltı</option>
+            <option>Çorba</option>
+            <option>Ana yemek</option>
+            <option>Meze</option>
+            <option>Tatlı</option>
+          </select>
+        </div>
+        <div class="alan">
+          <label for="sure">Süre</label>
+          <select id="sure" name="sure">
+            <option value="">Fark etmez</option>
+            <option value="25">En fazla 25 dakika</option>
+            <option value="45">En fazla 45 dakika</option>
+            <option value="60">En fazla 1 saat</option>
+          </select>
+        </div>
+        <div class="alan">
+          <label for="siralama">Sıralama</label>
+          <select id="siralama" name="siralama">
+            <option value="ad">Ada göre</option>
+            <option value="sure">En hızlı önce</option>
+            <option value="zorluk">En kolay önce</option>
+          </select>
+        </div>
+        <fieldset class="secenekler">
+          <legend>Yalnızca</legend>
+          <label><input type="checkbox" name="vejetaryen" value="1"><span>Vejetaryen</span></label>
+          <label><input type="checkbox" name="favori" value="1"><span>Favorilerim</span></label>
+        </fieldset>
+      </form>
+      <div class="liste-ust">
+        <p id="sonucSayisi" aria-live="polite"></p>
+        <button class="metin-dugme" id="temizleDugme" type="button" hidden>Filtreleri temizle</button>
+      </div>
+      <div id="listeDurumu"></div>
+      <div class="kartlar" id="tarifListesi"></div>
+    </section>
+  </main>
+
+  <footer class="alt">
+    <div class="ortu" aria-hidden="true"></div>
+    <div class="kap alt-ic">
+      <p class="alt-soz">Tencere kapağını bulur, tarif sahibini.</p>
+      <ul>
+        <li><a href="tarifler.html?mutfak=turk">Türk mutfağı</a></li>
+        <li><a href="tarifler.html?mutfak=dunya">Dünya mutfağı</a></li>
+        <li><a href="tarifler.html?favori=1">Favorilerim</a></li>
+        <li><a href="iletisim.html">Bize yaz</a></li>
+      </ul>
+      <p class="alt-not">CEN303 Web Mobil Programlama final projesi, 2026. Çizimler ve GIF'ler bu site için üretildi.</p>
+    </div>
+  </footer>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+</body>
+</html>

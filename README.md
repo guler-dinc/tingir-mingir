@@ -129,9 +129,7 @@ Hazır şablon veya başka bir projenin kodu kullanılmadı.
 | Tarifler | ![Tarifler, masaüstü](img/ekran/tarifler-masaustu.png) | ![Tarifler, telefon](img/ekran/tarifler-telefon.png) |
 | Tarif detayı | ![Tarif detayı, masaüstü](img/ekran/tarif-masaustu.png) | ![Tarif detayı, telefon](img/ekran/tarif-telefon.png) |
 | İletişim | ![İletişim, masaüstü](img/ekran/iletisim-masaustu.png) | ![İletişim, telefon](img/ekran/iletisim-telefon.png) |
-<!-- Dünya turu görüntülerini ekleyince bu satırın yorum işaretlerini sil:
 | Dünya turu | ![Dünya turu, masaüstü](img/ekran/dunya-masaustu.png) | ![Dünya turu, telefon](img/ekran/dunya-telefon.png) |
--->
 
 | Karanlık mod | Form hataları | API'ye ulaşılamayınca | Mobil menü |
 | --- | --- | --- | --- |
